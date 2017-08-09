@@ -1,4 +1,11 @@
 # **Retrofit2**
+
+## build.gradle
+You should use the latest version of retrofit2.
+
+    compile 'com.squareup.retrofit2:converter-gson:2.1.0'
+    compile 'com.squareup.retrofit2:retrofit:2.3.0'
+
 ## GooglePlaceService.java
 
 This interface helps building retrofit objects that requests to web-service.
@@ -34,23 +41,15 @@ This interface helps building retrofit objects that requests to web-service.
         }
     }
 ## AsyncTask.java
-    package com.example.leo.studyapi;
-
-    import com.androidtutorialpoint.googlemapsretrofit.POJO.Example;
-
-    import retrofit2.Response;
-
-    /**
-    * Created by leo on 2017-07-17.
-    */
 
     public interface AsyncResponse {
         void processFinish(Response<Example> res);
     }
+
 ## MainActivity.java
 
-
-    public class MainActivity extends FragmentActivity implements OnMapReadyCallback, AsyncResponse{
+    public class MainActivity implements AsyncResponse
+    {
 
         @Override
         protected void onCreate(Bundle savedInstanceState) {
