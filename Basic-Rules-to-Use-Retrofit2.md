@@ -2,7 +2,7 @@
 
 ## build.gradle
 You should use the latest version of retrofit2.
-```java
+```gradle
 compile 'com.squareup.retrofit2:converter-gson:2.1.0'
 compile 'com.squareup.retrofit2:retrofit:2.3.0'
 ```
@@ -43,13 +43,16 @@ class NetworkCall extends AsyncTask<Call, Void, Response<Example>> {
         delegate.processFinish(response);
     }
 }
+
 ## AsyncTask.java
 ```java
 public interface AsyncResponse {
     void processFinish(Response<Example> res);
 }
 ```
+
 ## MainActivity.java
+
 ```java
 public class MainActivity implements AsyncResponse
 {
