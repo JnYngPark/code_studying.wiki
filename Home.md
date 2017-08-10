@@ -1,1 +1,1 @@
-# Private history wiki for code studying
+# Private wiki for code studying
