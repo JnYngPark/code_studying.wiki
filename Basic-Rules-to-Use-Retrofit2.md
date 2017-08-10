@@ -2,10 +2,10 @@
 
 ## build.gradle
 You should use the latest version of retrofit2.
-
+'''java
     compile 'com.squareup.retrofit2:converter-gson:2.1.0'
     compile 'com.squareup.retrofit2:retrofit:2.3.0'
-
+'''
 ## GooglePlaceService.java
 
 This interface helps building retrofit objects that requests to web-service.
